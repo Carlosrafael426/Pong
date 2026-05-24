@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pong Atari</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="container">
+    <h1 class="title">PONG</h1>
+    <div class="ButtonContainer">
+      <button onclick="iniciarJogo()" id="startButton" class="button">
+        Iniciar Jogo
+      </button>
+      <button onclick="pausarJogo()" id="pauseButton" class="button">
+        Pausar Jogo
+      </button>
+      <button onclick="finalizarJogo()" id="finishButton" class="button">
+        Finalizar Jogo
+      </button>
+    </div>
+    <div class="nivel-container">
+      <label for="levelSelect">Dificuldade:</label>
+      <select id="levelSelect" onchange="atualizarNivel(this.value)">
+        <option value="facil">Fácil</option>
+        <option value="medio" selected>Médio</option>
+        <option value="dificil">Difícil</option>
+      </select>
+    </div>
+    <div class="controles">
+      <p>Use as setas para cima e para baixo para controlar a raquete.</p>
+      <p>Pressione o botão "Iniciar Jogo" para começar a jogar.</p>
+    </div>
+
+    <canvas id="gameCanvas" width="800" height="480"></canvas>
+
+    <script src="script.js"></script>
+  </body>
+</html>
